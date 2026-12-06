@@ -57,3 +57,55 @@ Checkout main and add your suggested changes to a feature branch. Open a pull re
 
 Make sure to validate all changes are working and update the CHANGELOG. (the format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).)
+
+
+## Applications to install
+
+```
+xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo >> /Users/kd/.zprofile                                                                
+    echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/kd/.zprofile
+    eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+brew install gh
+brew install --cask dbeaver-community
+brew install go
+brew install --cask obs
+brew install uv
+uv python install 3.15 --default
+uv python update-shell 
+
+# install VS Code from https://code.visualstudio.com/thank-you?dv=darwinarm64&build=stable
+# install Flutter from https://docs.flutter.dev/install/manual
+# install Chrome from https://www.google.com/chrome/
+
+# add the flutter sdk to the local folder
+sudo unzip ~/Downloads/flutter_macos_arm64_*-stable.zip -d /usr/local/ 
+
+# Set Flutter SDK ownership
+sudo chown -R "$(whoami)" /usr/local/flutter
+
+# Configure development tools in PATH
+PROFILE="$HOME/.zprofile"
+
+add_path() {
+    local entry="export PATH=\"$1:\$PATH\""
+
+    if ! grep -Fxq "$entry" "$PROFILE"; then
+        echo "$entry" >> "$PROFILE"
+    fi
+}
+
+touch "$PROFILE"
+
+add_path "/usr/local/go/bin"
+add_path "/usr/local/flutter/bin"
+add_path "/usr/local/bin"
+
+### Setup local Git
+git config --global user.name "Kevin Dowdy"
+git config --global user.email "kdowdy@kommunityworks.com"
+
+echo "Development environment configured successfully."
+
+```
