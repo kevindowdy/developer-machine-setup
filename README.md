@@ -59,7 +59,14 @@ Make sure to validate all changes are working and update the CHANGELOG. (the for
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).)
 
 
-## Applications to install
+
+## Applications to install manual
+Install VS Code from https://code.visualstudio.com/thank-you?dv=darwinarm64&build=stable
+Install Flutter from https://docs.flutter.dev/install/manual
+Install Chrome from https://www.google.com/chrome/
+Install Xcode from https://apps.apple.com/us/app/xcode/id497799835?mt=12Xcode then open the app
+
+## Applications to install auto
 
 ```
 xcode-select --install
@@ -74,10 +81,6 @@ brew install --cask obs
 brew install uv
 uv python install 3.15 --default
 uv python update-shell 
-
-# install VS Code from https://code.visualstudio.com/thank-you?dv=darwinarm64&build=stable
-# install Flutter from https://docs.flutter.dev/install/manual
-# install Chrome from https://www.google.com/chrome/
 
 # add the flutter sdk to the local folder
 sudo unzip ~/Downloads/flutter_macos_arm64_*-stable.zip -d /usr/local/ 
