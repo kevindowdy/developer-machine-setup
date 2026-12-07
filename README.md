@@ -80,7 +80,9 @@ brew install go
 brew install --cask obs
 brew install uv
 uv python install 3.15 --default
-uv python update-shell 
+uv python update-shell
+brew install ffmpeg
+
 
 # add the flutter sdk to the local folder
 sudo unzip ~/Downloads/flutter_macos_arm64_*-stable.zip -d /usr/local/ 
