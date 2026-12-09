@@ -65,6 +65,8 @@ Install VS Code from https://code.visualstudio.com/thank-you?dv=darwinarm64&buil
 Install Flutter from https://docs.flutter.dev/install/manual
 Install Chrome from https://www.google.com/chrome/
 Install Xcode from https://apps.apple.com/us/app/xcode/id497799835?mt=12Xcode then open the app
+Install Docker from https://docs.docker.com/desktop/setup/install/mac-install/ then open the app
+Install Claude Code
 
 ## Applications to install auto
 
